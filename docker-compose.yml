@@ -1,0 +1,18 @@
+
+services:
+  # PostgreSQL database
+  postgres:
+    image: postgres:17
+    container_name: prospera-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: prospera
+      POSTGRES_PASSWORD: prospera_dev
+      POSTGRES_DB: prospera
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
