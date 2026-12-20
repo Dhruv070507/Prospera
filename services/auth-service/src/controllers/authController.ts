@@ -1,0 +1,1 @@
+import {registerSchema, loginSchema} from '../validators/authValidator.js';

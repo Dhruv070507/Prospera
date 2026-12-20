@@ -7,5 +7,11 @@
     "api-gateway",
     "services/*",
     "packages/*"
-  ]
+  ],
+  "scripts": {
+    "postinstall": "prisma skills sync || exit 0"
+  },
+  "devDependencies": {
+    "prisma": "8.0.0-rc.43"
+  }
 }
